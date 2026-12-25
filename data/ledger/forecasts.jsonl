@@ -117,3 +117,4 @@
 {"close": 287.8, "date": "2026-12-21", "exposure": 0.0, "label": "crisis", "risk_multiplier": 0.4, "schema": 1, "series": "KC=F (arabica benchmark stand-in)"}
 {"close": 282.05, "date": "2026-12-22", "exposure": 0.0, "label": "crisis", "risk_multiplier": 0.4, "schema": 1, "series": "KC=F (arabica benchmark stand-in)"}
 {"close": 293.8, "date": "2026-12-23", "exposure": 0.0, "label": "crisis", "risk_multiplier": 0.4, "schema": 1, "series": "KC=F (arabica benchmark stand-in)"}
+{"close": 293.15, "date": "2026-12-24", "exposure": 0.0, "label": "crisis", "risk_multiplier": 0.4, "schema": 1, "series": "KC=F (arabica benchmark stand-in)"}
